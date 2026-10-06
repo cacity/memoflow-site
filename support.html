@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="MemoFlow support and troubleshooting in English, Simplified Chinese, and Traditional Chinese.">
+  <title>MemoFlow Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --accent: #087df1;
+      --text: #18212d;
+      --secondary: #5d6877;
+      --background: #f5f8fc;
+      --surface: #ffffff;
+      --border: #dce4ee;
+      --notice: #eef6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #eef4fb;
+        --secondary: #aab5c3;
+        --background: #0b1118;
+        --surface: #121b25;
+        --border: #293747;
+        --notice: #102943;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--background);
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); }
+    header, main, footer { width: min(900px, calc(100% - 32px)); margin-inline: auto; }
+    header { padding: 56px 0 26px; }
+    header p, footer { color: var(--secondary); }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.12; }
+    h2 { margin: 0 0 20px; font-size: 1.65rem; }
+    h3 { margin: 0; font-size: 1.08rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    nav a {
+      padding: 8px 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      text-decoration: none;
+    }
+    article {
+      margin: 18px 0;
+      padding: clamp(22px, 5vw, 42px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--surface);
+      box-shadow: 0 14px 40px rgba(20, 40, 70, 0.06);
+    }
+    details { padding: 16px 0; border-top: 1px solid var(--border); }
+    details:first-of-type { border-top: 0; }
+    summary { cursor: pointer; font-weight: 700; }
+    details p, details ul { margin-bottom: 0; }
+    .contact {
+      padding: 20px;
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      background: var(--notice);
+    }
+    .button {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      color: #fff;
+      background: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    footer { padding: 26px 0 56px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MemoFlow Support</h1>
+    <p>技术支持 · 技術支援</p>
+    <nav aria-label="Language navigation">
+      <a href="#english">English</a>
+      <a href="#simplified">简体中文</a>
+      <a href="#traditional">繁體中文</a>
+      <a href="privacy-policy.html">Privacy Policy / 隐私政策</a>
+    </nav>
+  </header>
+
+  <main>
+    <article id="english" lang="en">
+      <h2>English</h2>
+      <details open>
+        <summary>Recording will not start</summary>
+        <p>Open Settings → Privacy &amp; Security → Microphone and confirm that MemoFlow has permission. Also verify that the device has enough free storage.</p>
+      </details>
+      <details>
+        <summary>Live transcription or translation shows no text</summary>
+        <p>Allow Speech Recognition permission, choose the language being spoken, and allow the first language-model download to finish. Translation requires iOS 18 or later. Availability varies by language and device.</p>
+      </details>
+      <details>
+        <summary>Transcription does not continue after pause</summary>
+        <p>Resume the recording and allow a few seconds of clear speech. If the issue continues, stop and save the recording, then use Settings → Help &amp; Diagnostics to create a diagnostic report.</p>
+      </details>
+      <details>
+        <summary>Background or Lock Screen controls are unavailable</summary>
+        <p>Confirm that Live Activities and notifications are allowed for MemoFlow. Control Center recording controls require a supported system version and must first be added through Control Center customization.</p>
+      </details>
+      <details>
+        <summary>How to export or share content</summary>
+        <p>Open a recording and use the Share or Export controls. MemoFlow supports audio export and document formats such as plain text, Markdown, SRT, and VTT where available.</p>
+      </details>
+      <details>
+        <summary>How to delete my data</summary>
+        <p>Deleted recordings first move to Recently Deleted. Permanently delete them there, or use Settings → Storage Management → Empty Recently Deleted. Removing MemoFlow deletes local data not retained by an operating-system backup.</p>
+      </details>
+      <details>
+        <summary>What is included in a diagnostic report?</summary>
+        <p>The report is designed not to include recording audio, recording titles, notes, or transcript content. Review any file before sharing it.</p>
+      </details>
+    </article>
+
+    <article id="simplified" lang="zh-Hans">
+      <h2>简体中文</h2>
+      <details open>
+        <summary>无法开始录音</summary>
+        <p>前往“设置 → 隐私与安全性 → 麦克风”，确认 MemoFlow 已获得权限，并检查设备是否有足够的剩余存储空间。</p>
+      </details>
+      <details>
+        <summary>实时转录或翻译没有文字</summary>
+        <p>确认已允许语音识别权限，选择与说话内容一致的语言，并等待首次语言模型下载完成。翻译需要 iOS 18 或更高版本，可用性因语言和设备而异。</p>
+      </details>
+      <details>
+        <summary>暂停后没有继续转录</summary>
+        <p>恢复录音后，请用清晰声音继续说几秒。如果问题持续，请停止并安全保存录音，然后在“设置 → 帮助与诊断”中生成诊断报告。</p>
+      </details>
+      <details>
+        <summary>后台、锁屏或控制中心无法操作</summary>
+        <p>确认 MemoFlow 的实时活动和通知权限已开启。控制中心录音控件需要受支持的系统版本，并需先在控制中心的自定义页面添加。</p>
+      </details>
+      <details>
+        <summary>如何导出或分享</summary>
+        <p>打开录音详情并使用“分享”或“导出”。MemoFlow 支持音频导出，也可根据内容导出纯文本、Markdown、SRT 和 VTT 等格式。</p>
+      </details>
+      <details>
+        <summary>如何删除数据</summary>
+        <p>删除的录音会先进入“最近删除”。可在其中永久删除，或使用“设置 → 存储管理 → 清空最近删除”。卸载 MemoFlow 会删除未由操作系统备份保留的本地数据。</p>
+      </details>
+      <details>
+        <summary>诊断报告包含什么？</summary>
+        <p>诊断报告的设计不包含录音音频、录音标题、备注或逐字稿内容。分享任何文件前请先自行检查。</p>
+      </details>
+    </article>
+
+    <article id="traditional" lang="zh-Hant">
+      <h2>繁體中文</h2>
+      <details open>
+        <summary>無法開始錄音</summary>
+        <p>前往「設定 → 隱私權與安全性 → 麥克風」，確認 MemoFlow 已獲得權限，並檢查裝置是否有足夠的剩餘儲存空間。</p>
+      </details>
+      <details>
+        <summary>即時轉錄或翻譯沒有文字</summary>
+        <p>確認已允許語音辨識權限，選擇與說話內容一致的語言，並等待首次語言模型下載完成。翻譯需要 iOS 18 或更高版本，可用性因語言和裝置而異。</p>
+      </details>
+      <details>
+        <summary>暫停後沒有繼續轉錄</summary>
+        <p>復原錄音後，請用清晰聲音繼續說幾秒。如果問題持續，請停止並安全儲存錄音，然後在「設定 → 說明與診斷」中產生診斷報告。</p>
+      </details>
+      <details>
+        <summary>背景、鎖定畫面或控制中心無法操作</summary>
+        <p>確認 MemoFlow 的即時動態和通知權限已開啟。控制中心錄音控制項目需要受支援的系統版本，並需先在控制中心的自訂頁面加入。</p>
+      </details>
+      <details>
+        <summary>如何匯出或分享</summary>
+        <p>開啟錄音詳情並使用「分享」或「匯出」。MemoFlow 支援音訊匯出，也可依內容匯出純文字、Markdown、SRT 和 VTT 等格式。</p>
+      </details>
+      <details>
+        <summary>如何刪除資料</summary>
+        <p>刪除的錄音會先進入「最近刪除」。可在其中永久刪除，或使用「設定 → 儲存空間管理 → 清空最近刪除」。移除 MemoFlow 會刪除未由作業系統備份保留的本機資料。</p>
+      </details>
+      <details>
+        <summary>診斷報告包含什麼？</summary>
+        <p>診斷報告的設計不包含錄音音訊、錄音標題、備註或逐字稿內容。分享任何檔案前請先自行檢查。</p>
+      </details>
+    </article>
+
+    <article id="contact">
+      <h2>Contact / 联系方式 / 聯絡方式</h2>
+      <div class="contact">
+        <p>For non-sensitive support requests, open an issue in the MemoFlow support repository. Please include the app version, iOS version, device model, and steps to reproduce the problem.</p>
+        <p>如需非敏感技术支持，请在 MemoFlow 支持仓库提交 Issue，并说明 App 版本、iOS 版本、设备型号和问题复现步骤。</p>
+        <p>如需非敏感技術支援，請在 MemoFlow 支援儲存庫提交 Issue，並說明 App 版本、iOS 版本、裝置型號和問題重現步驟。</p>
+        <p><strong>Do not post recordings, transcripts, contact details, or other personal information in a public issue.</strong></p>
+        <a class="button" href="https://github.com/cacity/memoflow-site/issues" rel="noopener">Open MemoFlow Support Issues</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 MemoFlow. <a href="privacy-policy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
